@@ -1,0 +1,19 @@
+{
+  "name": "ip-inspect",
+  "version": "1.0.0",
+  "description": "Fast IP & network intelligence CLI — zero dependencies",
+  "main": "src/index.js",
+  "bin": {
+    "ip-inspect": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["ip", "network", "cli", "dns", "geolocation", "port-scan", "ssl"],
+  "author": "tomzhi919",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
